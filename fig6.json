@@ -1,0 +1,1214 @@
+[
+ {
+  "x": 14,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 14,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.10431289672851562,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "Alg2": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.6889855861663818,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "Fixed-State": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.013003110885620117,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "MaxTile": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.010505914688110352,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  }
+ },
+ {
+  "x": 16,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 16,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 191.0,
+   "n_sites": 10,
+   "tiles": 141,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 4.843348026275635,
+   "sites": [
+    1,
+    2,
+    3,
+    10,
+    37,
+    70,
+    71,
+    76,
+    77,
+    84
+   ],
+   "T": [
+    16,
+    16,
+    15,
+    2,
+    16,
+    12,
+    16,
+    16,
+    16,
+    16
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1,
+    1,
+    0,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 193.0,
+   "n_sites": 10,
+   "tiles": 143,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 9.634703636169434,
+   "sites": [
+    71,
+    4,
+    10,
+    2,
+    1,
+    37,
+    84,
+    77,
+    76,
+    70
+   ],
+   "T": [
+    16,
+    16,
+    4,
+    16,
+    16,
+    11,
+    16,
+    16,
+    16,
+    16
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    1,
+    0,
+    2,
+    0,
+    0,
+    1,
+    1,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.01186370849609375,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "MaxTile": {
+   "cost": 210.0,
+   "n_sites": 10,
+   "tiles": 160,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.08456730842590332,
+   "sites": [
+    1,
+    2,
+    3,
+    45,
+    63,
+    70,
+    71,
+    76,
+    77,
+    84
+   ],
+   "T": [
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16,
+    16
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ },
+ {
+  "x": 18,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 18,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 125.0,
+   "n_sites": 7,
+   "tiles": 90,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 10.200567245483398,
+   "sites": [
+    1,
+    2,
+    11,
+    18,
+    37,
+    71,
+    84
+   ],
+   "T": [
+    18,
+    18,
+    8,
+    3,
+    18,
+    18,
+    7
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 127.0,
+   "n_sites": 7,
+   "tiles": 92,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 3.5038650035858154,
+   "sites": [
+    6,
+    71,
+    2,
+    1,
+    10,
+    84,
+    37
+   ],
+   "T": [
+    9,
+    18,
+    18,
+    18,
+    4,
+    8,
+    17
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    1,
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.016377925872802734,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "MaxTile": {
+   "cost": 161.0,
+   "n_sites": 7,
+   "tiles": 126,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.03550362586975098,
+   "sites": [
+    1,
+    2,
+    3,
+    10,
+    37,
+    62,
+    71
+   ],
+   "T": [
+    18,
+    18,
+    18,
+    18,
+    18,
+    18,
+    18
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    2,
+    1,
+    0,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ },
+ {
+  "x": 20,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 20,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 102.0,
+   "n_sites": 5,
+   "tiles": 77,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 4.089187383651733,
+   "sites": [
+    1,
+    2,
+    18,
+    37,
+    71
+   ],
+   "T": [
+    19,
+    20,
+    4,
+    19,
+    15
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 102.0,
+   "n_sites": 5,
+   "tiles": 77,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 1.193784236907959,
+   "sites": [
+    2,
+    71,
+    1,
+    37,
+    18
+   ],
+   "T": [
+    19,
+    14,
+    20,
+    20,
+    4
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    1,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": null,
+   "n_sites": 0,
+   "tiles": 0,
+   "eta": 0.0,
+   "feasible": false,
+   "runtime": 0.017716646194458008,
+   "sites": [],
+   "T": [],
+   "height_idx": [],
+   "orient_idx": [],
+   "status": "infeasible (coverage target unreachable)",
+   "mip_gap": null
+  },
+  "MaxTile": {
+   "cost": 125.0,
+   "n_sites": 5,
+   "tiles": 100,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.06575131416320801,
+   "sites": [
+    1,
+    2,
+    63,
+    71,
+    84
+   ],
+   "T": [
+    20,
+    20,
+    20,
+    20,
+    20
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ },
+ {
+  "x": 22,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 22,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 91.0,
+   "n_sites": 4,
+   "tiles": 71,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 3.035024642944336,
+   "sites": [
+    1,
+    2,
+    10,
+    37
+   ],
+   "T": [
+    20,
+    22,
+    7,
+    22
+   ],
+   "height_idx": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 91.0,
+   "n_sites": 4,
+   "tiles": 71,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 1.3508760929107666,
+   "sites": [
+    2,
+    37,
+    1,
+    10
+   ],
+   "T": [
+    22,
+    22,
+    20,
+    7
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    1,
+    0,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": 701.0,
+   "n_sites": 27,
+   "tiles": 566,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 3.4511451721191406,
+   "sites": [
+    1,
+    2,
+    10,
+    29,
+    34,
+    35,
+    36,
+    39,
+    41,
+    42,
+    43,
+    44,
+    45,
+    50,
+    51,
+    52,
+    53,
+    54,
+    60,
+    61,
+    62,
+    68,
+    69,
+    70,
+    76,
+    85,
+    86
+   ],
+   "T": [
+    17,
+    22,
+    3,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    21,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    22,
+    21,
+    20
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "MaxTile": {
+   "cost": 108.0,
+   "n_sites": 4,
+   "tiles": 88,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.08158206939697266,
+   "sites": [
+    1,
+    2,
+    18,
+    37
+   ],
+   "T": [
+    22,
+    22,
+    22,
+    22
+   ],
+   "height_idx": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ },
+ {
+  "x": 24,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 24,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 91.0,
+   "n_sites": 4,
+   "tiles": 71,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 9.740754842758179,
+   "sites": [
+    1,
+    2,
+    10,
+    37
+   ],
+   "T": [
+    18,
+    24,
+    7,
+    22
+   ],
+   "height_idx": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 92.0,
+   "n_sites": 4,
+   "tiles": 72,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 1.3275156021118164,
+   "sites": [
+    2,
+    71,
+    37,
+    11
+   ],
+   "T": [
+    24,
+    24,
+    14,
+    10
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": 599.0,
+   "n_sites": 22,
+   "tiles": 489,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 18.472666025161743,
+   "sites": [
+    2,
+    4,
+    10,
+    29,
+    34,
+    35,
+    36,
+    39,
+    43,
+    44,
+    45,
+    51,
+    53,
+    54,
+    60,
+    61,
+    62,
+    68,
+    69,
+    70,
+    76,
+    86
+   ],
+   "T": [
+    24,
+    12,
+    4,
+    24,
+    24,
+    23,
+    24,
+    24,
+    24,
+    24,
+    24,
+    19,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    24,
+    23
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "MaxTile": {
+   "cost": 116.0,
+   "n_sites": 4,
+   "tiles": 96,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.06604623794555664,
+   "sites": [
+    2,
+    4,
+    55,
+    71
+   ],
+   "T": [
+    24,
+    24,
+    24,
+    24
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ },
+ {
+  "x": 26,
+  "params": {
+   "eta0": 1.0,
+   "T_max": 26,
+   "c_site": 5
+  },
+  "BB": {
+   "cost": 89.0,
+   "n_sites": 4,
+   "tiles": 69,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 6.756087779998779,
+   "sites": [
+    1,
+    2,
+    10,
+    37
+   ],
+   "T": [
+    14,
+    26,
+    7,
+    22
+   ],
+   "height_idx": [
+    0,
+    0,
+    1,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Alg2": {
+   "cost": 90.0,
+   "n_sites": 4,
+   "tiles": 70,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 1.579474687576294,
+   "sites": [
+    2,
+    71,
+    37,
+    11
+   ],
+   "T": [
+    26,
+    24,
+    14,
+    6
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    1,
+    1,
+    0
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "Fixed-State": {
+   "cost": 528.0,
+   "n_sites": 19,
+   "tiles": 433,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 19.73624348640442,
+   "sites": [
+    2,
+    10,
+    11,
+    34,
+    35,
+    36,
+    43,
+    44,
+    45,
+    53,
+    54,
+    60,
+    61,
+    62,
+    68,
+    69,
+    70,
+    76,
+    86
+   ],
+   "T": [
+    26,
+    4,
+    6,
+    26,
+    26,
+    26,
+    26,
+    26,
+    22,
+    26,
+    26,
+    26,
+    25,
+    26,
+    26,
+    26,
+    26,
+    26,
+    12
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  },
+  "MaxTile": {
+   "cost": 124.0,
+   "n_sites": 4,
+   "tiles": 104,
+   "eta": 1.0,
+   "feasible": true,
+   "runtime": 0.07425665855407715,
+   "sites": [
+    1,
+    4,
+    63,
+    71
+   ],
+   "T": [
+    26,
+    26,
+    26,
+    26
+   ],
+   "height_idx": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "orient_idx": [
+    0,
+    0,
+    1,
+    1
+   ],
+   "status": "Optimal",
+   "mip_gap": 0.0
+  }
+ }
+]

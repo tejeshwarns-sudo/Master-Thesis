@@ -1,0 +1,35 @@
+[
+ {
+  "params": {
+   "eta0": 1.0,
+   "T_max": 25
+  },
+  "BB_time": 9.255259990692139,
+  "BB_cost": 90.0,
+  "BB_status": "Optimal",
+  "Alg2_time": 1.3609843254089355,
+  "Alg2_cost": 91.0
+ },
+ {
+  "params": {
+   "eta0": 0.9,
+   "T_max": 25
+  },
+  "BB_time": 34.91350531578064,
+  "BB_cost": 39.0,
+  "BB_status": "Optimal",
+  "Alg2_time": 0.8876936435699463,
+  "Alg2_cost": 39.0
+ },
+ {
+  "params": {
+   "eta0": 1.0,
+   "T_max": 16
+  },
+  "BB_time": 4.928714036941528,
+  "BB_cost": 191.0,
+  "BB_status": "Optimal",
+  "Alg2_time": 9.082994937896729,
+  "Alg2_cost": 193.0
+ }
+]

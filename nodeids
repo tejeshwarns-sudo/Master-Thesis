@@ -1,0 +1,5 @@
+[
+  "tests/test_core.py::test_blockage_and_reflection",
+  "tests/test_core.py::test_free_space_los",
+  "tests/test_core.py::test_ilp_is_optimal_and_heuristics_feasible"
+]
